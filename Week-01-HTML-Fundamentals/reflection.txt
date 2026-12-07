@@ -1,0 +1,9 @@
+**Week 1 Assignment – HTML Fundamentals Reflection**
+
+During this week, I learned the basics of HTML and how it is used to create webpages. Before starting this assignment, I had only a basic idea about how websites were made. Now I understand how to create an HTML document using tags like html, head, title, and body. I also learned how to use headings, paragraphs, links, images, lists, and tables.
+
+The most challenging part for me was creating forms and understanding how different input types work. At first, I found it a little confusing, but practising each element helped me understand it better.
+
+I enjoyed learning about links, images, and semantic HTML elements because they helped me organise webpage content properly. Creating the resume webpage was also interesting because I could combine the concepts I learned in the previous tasks into one project.
+
+This assignment helped me understand that HTML is the foundation of web development. I feel more confident writing basic HTML now, and I would like to learn CSS and JavaScript next to make webpages more attractive and interactive.
