@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow - Study Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>StudyFlow</h1>
+        <a href="tasks.html">Explore JavaScript Concepts</a>
+        <p>Your Personal Study Dashboard</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>My Study Tasks</h2>
+            <p>Organize your daily study activities.</p>
+            <p id="taskCounter">Completed: 0 / 0</p>
+            <p id="taskProgress">Progress: 0%</p>
+            <p id="completionMessage"></p>
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter a study task"
+                    required
+                >
+
+                <button type="submit">Add Task</button>
+            </form>
+
+            <p id="formMessage"></p>
+
+            <ul id="taskList">
+                <!-- Study tasks will appear here -->
+            </ul>
+
+            <button id="clearTasks">Clear All Tasks</button>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search your tasks..."
+            >
+
+            <select id="filterTasks">
+                <option value="all">All Tasks</option>
+                <option value="completed">Completed Tasks</option>
+                <option value="pending">Pending Tasks</option>
+            </select>
+        </section>
+
+        <section>
+            <h2>Daily Study Tips</h2>
+
+            <button id="loadTips">Load Study Tips</button>
+
+            <div id="tipsContainer">
+                <p>Click the button to load study tips.</p>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
