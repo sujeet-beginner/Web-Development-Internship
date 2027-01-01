@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Information Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1 id="mainHeading">Student Information Dashboard</h1>
+        <p>Manage student information using JavaScript DOM.</p>
+    </header>
+
+    <main>
+
+        <section class="dashboard">
+
+            <h2>Student Details</h2>
+
+            <div id="studentInfo">
+                <p>Name: Sujeet</p>
+                <p>Course: Web Development</p>
+                <p>Age: 22</p>
+            </div>
+
+            <button id="changeTextBtn">Change Heading</button>
+
+            <button id="changeStyleBtn">Change Style</button>
+
+        </section>
+
+
+        <section class="dashboard">
+
+            <h2>Student List</h2>
+
+            <ul id="studentList">
+                <li>Rahul</li>
+                <li>Priya</li>
+                <li>Amit</li>
+            </ul>
+
+            <button id="addStudentBtn">Add Student</button>
+
+            <button id="removeStudentBtn">Remove Student</button>
+
+        </section>
+
+
+        <!-- Task 5: JavaScript Events -->
+
+        <section class="dashboard">
+
+            <h2>JavaScript Events Practice</h2>
+
+            <!-- Input Event -->
+            <label for="studentName">Enter Student Name:</label>
+
+            <input type="text" id="studentName" placeholder="Type your name">
+
+            <p id="inputMessage">Your name will appear here.</p>
+
+
+            <!-- Change Event -->
+            <label for="courseSelect">Select Course:</label>
+
+            <select id="courseSelect">
+                <option value="">Choose a course</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="Python">Python</option>
+            </select>
+
+            <p id="courseMessage">Your selected course will appear here.</p>
+
+
+            <!-- Submit Event -->
+            <form id="studentForm">
+
+                <input
+                    type="email"
+                    id="emailInput"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <button type="submit">Submit Details</button>
+
+            </form>
+
+            <p id="formMessage"></p>
+
+
+            <!-- Mouse Event -->
+            <div id="mouseBox">
+                Move your mouse over this box!
+            </div>
+
+
+            <!-- Keyboard Event -->
+            <p id="keyboardMessage">
+                Press any key on your keyboard.
+            </p>
+
+        </section>
+
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+    padding: 30px;
+}
+
+header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+}
+
+.dashboard {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard h2 {
+    margin-bottom: 15px;
+    color: #2563eb;
+}
+
+#studentInfo {
+    background-color: #eff6ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+#studentInfo p {
+    margin-bottom: 8px;
+}
+
+ul {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+
+
+/* Task 5 - JavaScript Events */
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+#inputMessage,
+#courseMessage,
+#formMessage {
+    margin: 10px 0;
+    color: #2563eb;
+}
+
+#mouseBox {
+    background-color: #dbeafe;
+    padding: 25px;
+    margin-top: 20px;
+    text-align: center;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#keyboardMessage {
+    margin-top: 20px;
+    font-weight: bold;
+}
