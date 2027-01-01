@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Record Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Record Manager</h1>
+        <p>Manage student records easily using JavaScript</p>
+    </header>
+
+    <main>
+
+        <section class="card">
+
+            <h2>Add Student</h2>
+
+            <form id="studentForm">
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter student name"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="studentMarks"
+                    placeholder="Enter marks (0-100)"
+                    min="0"
+                    max="100"
+                    required
+                >
+
+                <button type="submit">Add Student</button>
+
+            </form>
+
+            <p id="formMessage"></p>
+
+        </section>
+
+
+        <section class="card">
+
+            <h2>Student Records</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search student by name"
+            >
+
+            <div id="studentList">
+                <!-- Student records will appear here -->
+            </div>
+
+        </section>
+
+
+        <section class="card">
+
+            <h2>Student Statistics</h2>
+
+            <p id="totalStudents">Total Students: 0</p>
+
+            <p id="averageMarks">Average Marks: 0</p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
